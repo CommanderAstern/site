@@ -241,6 +241,13 @@ export const konvaUsers = [
     url: "https://wavegrain.com/",
     small: true,
   },
+  {
+    name: "AxiomStory",
+    description: <Translate id="homepage.showcase.axiomstory">An AI video studio that turns scripts and chapters into videos; its picture editor (crop, text, AI redraw brush) runs on a Konva stage</Translate>,
+    image: "/assets/users/axiomstory.jpg",
+    url: "https://axiomstory.com/",
+    small: true,
+  },
 ];
 
 function AnimatedSubtitle() {
